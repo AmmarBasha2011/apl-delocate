@@ -1,20 +1,20 @@
 {
-  "name": "delocate",
-  "package": "delocate",
-  "version": "1.0.0",
-  "title": "مكتبة delocate — مكتبة delocate للغة APL للغة APL",
-  "description": "مكتبة delocate للغة APL. كلمات عربية للغة APL تلف حزمة delocate.",
-  "entry": "delocate_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "delocate"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "delocate"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-delocate"
+ "name": "delocate",
+ "package": "delocate",
+ "version": "1.0.0",
+ "title": "مكتبة delocate للغة APL",
+ "description": "مكتبة delocate للغة APL. كلمات عربية للغة APL تلف حزمة delocate.",
+ "entry": "delocate_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "delocate"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "delocate"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-delocate"
 }
