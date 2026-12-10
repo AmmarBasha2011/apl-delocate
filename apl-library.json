@@ -3,7 +3,7 @@
  "package": "delocate",
  "version": "1.0.0",
  "title": "مكتبة delocate للغة APL",
- "description": "مكتبة delocate للغة APL. كلمات عربية للغة APL تلف حزمة delocate.",
+ "description": "نقل مكتبات macOS الديناميكية إلى الحزمة بأسماء عربية: قراءة معلومات الحزمة وكتابتها.",
  "entry": "delocate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
